@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentina Soto Pizarro — Gerente Comercial & Growth</title>
+<link rel="icon" type="image/png" href="../assets/vsfavicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14171c;
+    --surface:#1c2127;
+    --surface-soft:#262c34;
+    --lime:#c6ff4a;
+    --lime-deep:#6fae22;
+    --coral:#ff6a4d;
+    --paper:#f1f3ee;
+    --card:#ffffff;
+    --text-dark:#1a1d22;
+    --muted:#6b7280;
+    --muted-light:#9aa6b2;
+    --border:#e1e4de;
+
+    --display:'Space Grotesk', sans-serif;
+    --body:'IBM Plex Sans', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+
+    --container:1160px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--body);
+    background:var(--paper);
+    color:var(--text-dark);
+    line-height:1.6;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--container);margin:0 auto;padding:0 28px;}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--lime-deep);outline-offset:3px;}
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:0.75rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--lime-deep);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:16px;
+  }
+  .eyebrow::before{content:"";display:block;width:24px;height:2px;background:var(--lime-deep);}
+  .eyebrow--light{color:var(--lime);}
+  .eyebrow--light::before{background:var(--lime);}
+
+  .section-title{
+    font-family:var(--display);
+    font-weight:700;
+    font-size:clamp(1.9rem,3.6vw,2.8rem);
+    line-height:1.2;
+    letter-spacing:-0.01em;
+    margin-bottom:1rem;
+  }
+  .section-lede{max-width:620px;color:var(--muted);font-size:1.02rem;}
+  section{padding:84px 0;}
+  @media (max-width:700px){section{padding:56px 0;}}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}*{animation:none !important;}}
+
+  /* ===================== HEADER ===================== */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(241,243,238,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 28px;max-width:var(--container);margin:0 auto;
+  }
+  .nav__brand{
+    font-family:var(--display);font-weight:700;font-size:1.15rem;
+    display:flex;align-items:center;gap:10px;
+  }
+  .nav__brand .dot{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--lime-deep);
+    box-shadow:0 0 0 3px rgba(111,174,34,0.18);
+  }
+  .nav__links{display:flex;gap:26px;list-style:none;font-size:0.92rem;}
+  .nav__links a{color:var(--muted);transition:color .2s ease;padding:4px 0;border-bottom:1px solid transparent;}
+  .nav__links a:hover{color:var(--text-dark);border-color:var(--lime-deep);}
+  .nav__cta{
+    font-family:var(--mono);font-size:0.8rem;
+    color:var(--ink);background:var(--lime);
+    padding:9px 18px;border-radius:6px;white-space:nowrap;
+    transition:background .2s ease;
+  }
+  .nav__cta:hover{background:#d7ff7a;}
+  .nav__toggle{display:none;}
+
+  @media (max-width:880px){
+    .nav__links{display:none;}
+    .nav__toggle{display:inline-flex;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;}
+    .nav__toggle span{width:22px;height:2px;background:var(--text-dark);}
+    .nav__cta{display:none;}
+    .nav.open .nav__links{
+      display:flex;flex-direction:column;
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--paper);padding:18px 28px 22px;gap:16px;
+      border-bottom:1px solid var(--border);
+    }
+    .nav.open .nav__cta{display:inline-block;margin:6px 28px 18px;text-align:center;}
+  }
+
+  /* ===================== HERO ===================== */
+  .hero{padding:80px 0 0;}
+  .hero__inner{
+    display:grid;grid-template-columns:1.05fr 0.95fr;
+    gap:48px;align-items:center;
+  }
+  .hero__copy h1{
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(2.4rem,5.4vw,3.8rem);
+    line-height:1.12;letter-spacing:-0.02em;
+  }
+  .hero__copy h1 span{color:var(--lime-deep);}
+  .hero__copy p{margin-top:22px;max-width:46ch;color:var(--muted);font-size:1.06rem;}
+  .hero__actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;}
+  .btn{
+    font-family:var(--mono);font-size:0.85rem;letter-spacing:0.02em;
+    padding:13px 24px;border-radius:8px;
+    transition:all .2s ease;display:inline-flex;align-items:center;gap:8px;
+  }
+  .btn--primary{background:var(--ink);color:var(--lime);border:1px solid var(--ink);}
+  .btn--primary:hover{background:#000;}
+  .btn--ghost{background:transparent;color:var(--text-dark);border:1px solid var(--border);}
+  .btn--ghost:hover{border-color:var(--lime-deep);color:var(--lime-deep);}
+
+  /* dashboard card */
+  .dash{
+    background:var(--ink);color:#fff;
+    border-radius:14px;padding:26px;
+    box-shadow:0 30px 60px -30px rgba(20,23,28,0.5);
+  }
+  .dash__top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px;}
+  .dash__label{font-family:var(--mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted-light);}
+  .dash__big{font-family:var(--display);font-size:2.1rem;font-weight:700;color:var(--lime);line-height:1;margin-top:4px;}
+  .dash__badge{
+    font-family:var(--mono);font-size:0.7rem;color:var(--ink);
+    background:var(--lime);padding:4px 10px;border-radius:999px;
+    white-space:nowrap;
+  }
+  .dash__bar-track{height:8px;border-radius:4px;background:var(--surface-soft);overflow:hidden;margin-top:10px;}
+  .dash__bar-fill{
+    height:100%;border-radius:4px;
+    background:linear-gradient(90deg,var(--lime-deep),var(--lime));
+    width:0%;transition:width 1.6s cubic-bezier(.16,1,.3,1);
+  }
+  .dash__row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px;}
+  .dash__chart{margin-top:24px;}
+  .dash__chart svg{width:100%;height:auto;display:block;}
+  .dash__chart-path{
+    stroke-dasharray:420;stroke-dashoffset:420;
+    transition:stroke-dashoffset 1.8s ease;
+  }
+  .dash.visible .dash__chart-path{stroke-dashoffset:0;}
+  .dash__chart-fill{opacity:0;transition:opacity 1.2s ease 0.6s;}
+  .dash.visible .dash__chart-fill{opacity:1;}
+  .dash__foot{display:flex;justify-content:space-between;margin-top:8px;font-family:var(--mono);font-size:0.7rem;color:var(--muted-light);}
+  .dash__stat-label{font-family:var(--mono);font-size:0.68rem;color:var(--muted-light);letter-spacing:0.1em;text-transform:uppercase;}
+  .dash__stat-val{font-family:var(--display);font-size:1.4rem;font-weight:700;margin-top:4px;}
+
+  @media (max-width:880px){
+    .hero__inner{grid-template-columns:1fr;}
+    .dash{order:-1;}
+  }
+
+  /* ===================== SOBRE MI ===================== */
+  .about{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+  .about__grid{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:start;}
+  .about__text p{margin-bottom:1.05rem;max-width:60ch;}
+  .about__text p:first-of-type{
+    font-family:var(--display);font-size:1.3rem;font-weight:600;line-height:1.45;
+  }
+
+  .profile-card{
+    border:1px solid var(--border);border-radius:14px;
+    padding:28px;background:var(--paper);
+    position:relative;overflow:hidden;
+  }
+  .profile-card__top{
+    height:56px;background:linear-gradient(120deg,var(--ink),var(--surface-soft));
+    margin:-28px -28px 0;border-radius:14px 14px 0 0;
+  }
+  .profile-card__avatar{
+    width:64px;height:64px;border-radius:50%;
+    background:var(--lime);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);font-weight:700;font-size:1.4rem;
+    border:4px solid var(--paper);
+    margin-top:-32px;margin-left:24px;
+    position:relative;
+  }
+  .profile-card__name{font-family:var(--display);font-weight:700;font-size:1.25rem;margin-top:14px;padding:0 24px;}
+  .profile-card__role{color:var(--muted);font-size:0.92rem;padding:2px 24px 18px;}
+  .profile-card__badge{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--mono);font-size:0.74rem;
+    background:#eaffc4;color:var(--lime-deep);
+    padding:6px 12px;border-radius:999px;margin:0 24px 18px;
+  }
+  .profile-card__badge .dot{width:7px;height:7px;border-radius:50%;background:var(--lime-deep);}
+  .profile-card dl{
+    display:grid;grid-template-columns:auto 1fr;gap:10px 16px;
+    font-size:0.88rem;padding:0 24px 24px;
+  }
+  .profile-card dt{font-family:var(--mono);color:var(--muted);white-space:nowrap;font-size:0.78rem;}
+  .profile-card dd{font-weight:500;}
+
+  @media (max-width:880px){
+    .about__grid{grid-template-columns:1fr;}
+    .profile-card{order:-1;max-width:420px;}
+  }
+
+  /* ===================== EXPERIENCIA ===================== */
+  .experience{background:var(--paper);}
+  .deal-list{margin-top:48px;display:flex;flex-direction:column;gap:16px;}
+  .deal{
+    background:var(--card);border:1px solid var(--border);
+    border-left:4px solid var(--lime-deep);
+    border-radius:10px;padding:26px 28px;
+  }
+  .deal--current{border-left-color:var(--coral);}
+  .deal__top{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    gap:16px;flex-wrap:wrap;margin-bottom:10px;
+  }
+  .deal__role{font-family:var(--display);font-weight:700;font-size:1.18rem;}
+  .deal__company{color:var(--muted);font-size:0.95rem;}
+  .deal__period{font-family:var(--mono);font-size:0.78rem;color:var(--muted);white-space:nowrap;}
+  .deal__stage{
+    font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;
+    padding:4px 10px;border-radius:999px;
+    background:#eaffc4;color:var(--lime-deep);white-space:nowrap;
+  }
+  .deal--current .deal__stage{background:#ffe4dc;color:var(--coral);}
+  .deal__desc{color:var(--text-dark);font-size:0.96rem;max-width:70ch;margin-bottom:14px;}
+  .deal__metric{
+    display:inline-flex;align-items:baseline;gap:8px;
+    font-family:var(--mono);font-size:0.85rem;
+    background:var(--paper);border:1px solid var(--border);
+    padding:8px 14px;border-radius:8px;
+  }
+  .deal__metric b{font-family:var(--display);font-size:1.1rem;color:var(--lime-deep);}
+
+  /* ===================== HITOS ===================== */
+  .milestones{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+  .milestone-grid{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+  .milestone{
+    background:var(--paper);border:1px solid var(--border);border-radius:12px;
+    padding:30px;display:flex;flex-direction:column;gap:14px;
+  }
+  .milestone__tag{
+    font-family:var(--mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);
+  }
+  .milestone__title{font-family:var(--display);font-size:1.3rem;font-weight:700;line-height:1.3;}
+  .milestone__row{display:flex;gap:10px;font-size:0.93rem;}
+  .milestone__row b{
+    font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;
+    color:var(--lime-deep);flex:0 0 80px;padding-top:3px;
+  }
+  .milestone__result{
+    margin-top:auto;padding-top:16px;border-top:1px dashed var(--border);
+    display:flex;align-items:baseline;gap:12px;
+  }
+  .milestone__metric{font-family:var(--display);font-size:1.7rem;font-weight:700;color:var(--lime-deep);line-height:1;}
+  .milestone__metric-label{font-size:0.85rem;color:var(--muted);}
+  @media (max-width:860px){.milestone-grid{grid-template-columns:1fr;}}
+
+  /* ===================== HABILIDADES (quota meters) ===================== */
+  .skills{background:var(--ink);color:#fff;}
+  .skills .section-lede{color:var(--muted-light);}
+  .quota-list{margin-top:50px;display:flex;flex-direction:column;gap:26px;}
+  .quota{display:grid;grid-template-columns:240px 1fr 70px;align-items:center;gap:24px;}
+  .quota__name{font-size:0.97rem;font-weight:500;}
+  .quota__track{position:relative;height:10px;border-radius:5px;background:var(--surface-soft);}
+  .quota__fill{
+    position:absolute;left:0;top:0;height:100%;border-radius:5px;
+    background:linear-gradient(90deg,var(--lime-deep),var(--lime));
+    width:0%;transition:width 1.4s cubic-bezier(.16,1,.3,1);
+  }
+  .quota__target{
+    position:absolute;top:-5px;bottom:-5px;left:71.4%;
+    width:2px;background:var(--coral);
+  }
+  .quota__target::after{
+    content:"cuota";position:absolute;top:-18px;left:50%;transform:translateX(-50%);
+    font-family:var(--mono);font-size:0.62rem;color:var(--coral);white-space:nowrap;
+  }
+  .quota.visible .quota__fill{width:var(--level);}
+  .quota__pct{font-family:var(--mono);font-size:0.85rem;color:var(--lime);text-align:right;}
+  @media (max-width:780px){
+    .quota{grid-template-columns:1fr;gap:10px;}
+    .quota__pct{text-align:left;}
+    .quota__target::after{display:none;}
+  }
+
+  /* ===================== EDUCACION ===================== */
+  .education{background:var(--paper);}
+  .edu-grid{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+  .edu{background:var(--card);padding:26px 28px;display:flex;flex-direction:column;gap:6px;}
+  .edu__year{font-family:var(--mono);font-size:0.75rem;color:var(--lime-deep);}
+  .edu__title{font-family:var(--display);font-weight:700;font-size:1.08rem;}
+  .edu__org{color:var(--muted);font-size:0.9rem;}
+  @media (max-width:760px){.edu-grid{grid-template-columns:1fr;}}
+
+  /* ===================== RECOMENDACIONES ===================== */
+  .recs{background:var(--card);border-top:1px solid var(--border);}
+  .rec-grid{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .rec{
+    border:1px solid var(--border);border-radius:12px;padding:26px;
+    display:flex;flex-direction:column;gap:18px;background:var(--paper);
+  }
+  .rec__quote{font-size:0.96rem;color:var(--text-dark);line-height:1.55;}
+  .rec__person{display:flex;align-items:center;gap:12px;}
+  .rec__avatar{
+    width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--lime);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);font-weight:700;font-size:0.95rem;flex:0 0 42px;
+  }
+  .rec__name{font-weight:600;font-size:0.92rem;}
+  .rec__role{font-family:var(--mono);font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;}
+  @media (max-width:880px){.rec-grid{grid-template-columns:1fr;}}
+
+  /* ===================== CONTACTO ===================== */
+  .contact{background:var(--ink);color:#fff;}
+  .contact__grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center;}
+  .contact h2{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.4vw,3rem);line-height:1.18;margin-bottom:18px;}
+  .contact p{color:var(--muted-light);max-width:48ch;margin-bottom:26px;}
+  .contact__list{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .contact__list li{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--surface-soft);padding-bottom:12px;font-size:0.98rem;}
+  .contact__list b{font-family:var(--mono);font-size:0.72rem;letter-spacing:0.12em;color:var(--lime);text-transform:uppercase;}
+  .contact__list a:hover{color:var(--lime);}
+  .open-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--mono);font-size:0.8rem;color:var(--lime);
+    border:1px solid var(--surface-soft);padding:8px 16px;border-radius:999px;
+    margin-bottom:24px;
+  }
+  .open-badge .dot{
+    width:8px;height:8px;border-radius:50%;background:var(--lime);
+    box-shadow:0 0 0 0 rgba(198,255,74,0.6);
+    animation:pulse 2.4s ease-out infinite;
+  }
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(198,255,74,0.5);}70%{box-shadow:0 0 0 8px rgba(198,255,74,0);}100%{box-shadow:0 0 0 0 rgba(198,255,74,0);}}
+  @media (max-width:880px){.contact__grid{grid-template-columns:1fr;gap:36px;}}
+
+  footer{background:var(--surface);color:var(--muted-light);font-size:0.85rem;padding:22px 0;}
+  .footer__inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+  .footer__inner span{font-family:var(--mono);}
+
+  /* ===================== CUSTOM EXECUTIVE LAYOUT ===================== */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding:0 0 54px;
+    background:
+      linear-gradient(135deg, rgba(198,255,74,0.12), transparent 34%),
+      radial-gradient(circle at 86% 12%, rgba(255,106,77,0.12), transparent 28%),
+      var(--paper);
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    inset:auto -6vw -90px auto;
+    width:42vw;
+    height:42vw;
+    border:1px solid rgba(111,174,34,0.18);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .executive-hero{
+    grid-template-columns:minmax(0, 0.9fr) minmax(360px, 0.78fr);
+  }
+  .hero-cover{
+    position:relative;
+    width:100%;
+    min-height:680px;
+    overflow:hidden;
+    border-radius:0;
+    background:var(--ink);
+    clip-path:polygon(0 0, 100% 0, 100% 82%, 50% 100%, 0 82%);
+    box-shadow:0 34px 80px -34px rgba(20,23,28,0.58);
+    isolation:isolate;
+  }
+  .hero-cover::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:1;
+    background:
+      linear-gradient(90deg, rgba(20,23,28,0.82), rgba(20,23,28,0.34) 48%, rgba(20,23,28,0.66)),
+      linear-gradient(180deg, rgba(20,23,28,0.05), rgba(20,23,28,0.58));
+  }
+  .hero-cover img{
+    width:100%;
+    height:100%;
+    min-height:680px;
+    display:block;
+    object-fit:cover;
+    object-position:center;
+    transform:scale(1.05);
+    transition:transform 1.2s cubic-bezier(.16,1,.3,1);
+  }
+  .hero-cover.visible img{
+    transform:scale(1);
+  }
+  .hero-cover__identity{
+    position:absolute;
+    left:clamp(24px, 6vw, 72px);
+    top:clamp(92px, 13vw, 140px);
+    z-index:2;
+    max-width:620px;
+    color:#fff;
+  }
+  .hero-cover__identity .eyebrow{
+    color:var(--lime);
+  }
+  .hero-cover__identity .eyebrow::before{
+    background:var(--lime);
+  }
+  .hero-cover__identity h1{
+    font-family:var(--display);
+    font-size:clamp(3rem, 8vw, 6.8rem);
+    line-height:0.92;
+    letter-spacing:-0.05em;
+  }
+  .hero-cover__identity > span{
+    display:block;
+    margin-top:18px;
+    color:rgba(255,255,255,0.78);
+    font-family:var(--mono);
+    font-size:0.86rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+  }
+  .hero-statement{
+    max-width:920px;
+    margin:42px auto 0;
+    text-align:center;
+  }
+  .hero-statement h2{
+    font-family:var(--display);
+    font-weight:700;
+    font-size:clamp(2.25rem, 5.4vw, 4.3rem);
+    line-height:1.05;
+    letter-spacing:-0.035em;
+  }
+  .hero-statement h2 span{
+    color:var(--lime-deep);
+  }
+  .hero-statement p{
+    max-width:680px;
+    margin:20px auto 0;
+    color:var(--muted);
+    font-size:1.06rem;
+  }
+  .hero-statement .hero__actions{
+    justify-content:center;
+  }
+  .executive-portrait{
+    position:relative;
+    min-height:560px;
+    border-radius:28px;
+    overflow:hidden;
+    background:var(--ink);
+    box-shadow:0 34px 80px -34px rgba(20,23,28,0.58);
+    isolation:isolate;
+  }
+  .executive-portrait::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg, rgba(20,23,28,0.05), rgba(20,23,28,0.72));
+    z-index:1;
+  }
+  .executive-portrait img{
+    width:100%;
+    height:100%;
+    min-height:560px;
+    display:block;
+    object-fit:cover;
+    object-position:center;
+    transform:scale(1.04);
+    transition:transform 1.2s cubic-bezier(.16,1,.3,1);
+  }
+  .executive-portrait.visible img{
+    transform:scale(1);
+  }
+  .portrait-note{
+    position:absolute;
+    z-index:2;
+    display:grid;
+    gap:2px;
+    min-width:138px;
+    padding:14px 16px;
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:16px;
+    color:#fff;
+    background:rgba(20,23,28,0.72);
+    backdrop-filter:blur(14px);
+    animation:floatNote 5s ease-in-out infinite;
+  }
+  .portrait-note span{
+    font-family:var(--display);
+    color:var(--lime);
+    font-size:1.5rem;
+    font-weight:700;
+    line-height:1;
+  }
+  .portrait-note small{
+    font-family:var(--mono);
+    color:rgba(255,255,255,0.7);
+    font-size:0.68rem;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+  }
+  .note-a{left:clamp(28px, 7vw, 94px);bottom:clamp(92px, 14vw, 150px);}
+  .note-b{right:clamp(34px, 8vw, 112px);top:clamp(128px, 18vw, 190px);animation-delay:-1.6s;}
+  .note-c{right:clamp(74px, 18vw, 260px);bottom:clamp(138px, 18vw, 210px);animation-delay:-3.1s;}
+  @keyframes floatNote{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-9px);}
+  }
+  .hero-command-strip{
+    position:relative;
+    z-index:1;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    margin-top:34px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:18px;
+    background:var(--border);
+  }
+  .hero-command-strip div{
+    padding:22px;
+    background:rgba(255,255,255,0.72);
+  }
+  .hero-command-strip span,
+  .system-board span{
+    display:inline-flex;
+    margin-bottom:14px;
+    font-family:var(--mono);
+    color:var(--lime-deep);
+    font-size:0.72rem;
+    font-weight:600;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+  }
+  .hero-command-strip strong{
+    display:block;
+    margin-bottom:8px;
+    font-family:var(--display);
+    font-size:1.05rem;
+  }
+  .hero-command-strip p{
+    color:var(--muted);
+    font-size:0.92rem;
+  }
+  .about{
+    background:var(--card);
+  }
+  .operating-room{
+    grid-template-columns:minmax(0, 0.9fr) minmax(360px, 1.05fr);
+    align-items:center;
+  }
+  .about__text .section-title{
+    max-width:760px;
+  }
+  .war-room{
+    position:relative;
+    min-height:430px;
+    overflow:hidden;
+    border-radius:24px;
+    background:var(--surface);
+    box-shadow:0 26px 64px -34px rgba(20,23,28,0.55);
+  }
+  .war-room img{
+    width:100%;
+    height:100%;
+    min-height:430px;
+    display:block;
+    object-fit:cover;
+  }
+  .war-room__caption{
+    position:absolute;
+    left:18px;
+    right:18px;
+    bottom:18px;
+    padding:18px;
+    border-radius:18px;
+    color:#fff;
+    background:rgba(20,23,28,0.78);
+    backdrop-filter:blur(14px);
+  }
+  .war-room__caption span{
+    display:block;
+    margin-bottom:8px;
+    font-family:var(--mono);
+    color:var(--lime);
+    font-size:0.7rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+  }
+  .war-room__caption strong{
+    font-family:var(--display);
+    font-size:1.25rem;
+    line-height:1.2;
+  }
+  .system-board{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:16px;
+    margin-top:28px;
+  }
+  .system-board article{
+    position:relative;
+    overflow:hidden;
+    min-height:210px;
+    padding:24px;
+    border:1px solid var(--border);
+    border-radius:18px;
+    background:var(--paper);
+  }
+  .system-board article::after{
+    content:"";
+    position:absolute;
+    right:-34px;
+    bottom:-34px;
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:rgba(198,255,74,0.28);
+  }
+  .system-board h3{
+    position:relative;
+    z-index:1;
+    margin-bottom:10px;
+    font-family:var(--display);
+    font-size:1.22rem;
+  }
+  .system-board p{
+    position:relative;
+    z-index:1;
+    color:var(--muted);
+    font-size:0.95rem;
+  }
+  .deal-list{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:16px;
+    overflow:visible;
+    padding-bottom:0;
+  }
+  .deal{
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    border-left:1px solid var(--border);
+    border-top:5px solid var(--lime-deep);
+    scroll-snap-align:start;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .deal:hover{
+    transform:translateY(-6px);
+    box-shadow:0 22px 46px -28px rgba(20,23,28,0.45);
+  }
+  .deal:first-child{
+    grid-column:1 / -1;
+  }
+  .deal--current{border-top-color:var(--coral);}
+  .deal__desc{
+    max-width:none;
+    margin-bottom:16px;
+  }
+  .deal__metric{
+    margin-top:auto;
+    max-width:100%;
+    flex-wrap:wrap;
+    white-space:normal;
+  }
+  .milestone-grid{
+    grid-template-columns:1.1fr 0.9fr;
+  }
+  .milestone{
+    position:relative;
+    overflow:hidden;
+    border-radius:22px;
+  }
+  .milestone:nth-child(1),
+  .milestone:nth-child(4){
+    background:var(--ink);
+    color:#fff;
+  }
+  .milestone:nth-child(1) .milestone__row span,
+  .milestone:nth-child(4) .milestone__row span,
+  .milestone:nth-child(1) .milestone__metric-label,
+  .milestone:nth-child(4) .milestone__metric-label{
+    color:var(--muted-light);
+  }
+  .milestone::before{
+    content:"";
+    position:absolute;
+    inset:auto -60px -60px auto;
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    background:rgba(198,255,74,0.2);
+  }
+  .quota-list{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:14px;
+  }
+  .quota{
+    grid-template-columns:1fr auto;
+    gap:14px;
+    padding:18px;
+    border:1px solid var(--surface-soft);
+    border-radius:16px;
+    background:rgba(255,255,255,0.045);
+  }
+  .quota__track{
+    grid-column:1 / -1;
+  }
+  .edu-grid{
+    grid-template-columns:repeat(3, 1fr);
+    gap:12px;
+    background:transparent;
+    border:0;
+    border-radius:0;
+  }
+  .edu{
+    border:1px solid var(--border);
+    border-radius:16px;
+  }
+  .rec-grid{
+    grid-template-columns:1fr;
+  }
+  .rec{
+    display:grid;
+    grid-template-columns:minmax(0, 1fr) 260px;
+    align-items:center;
+    border-radius:20px;
+  }
+  @media (max-width:920px){
+    .executive-hero,
+    .operating-room{
+      grid-template-columns:1fr;
+    }
+    .executive-portrait,
+    .executive-portrait img,
+    .war-room,
+    .war-room img{
+      min-height:420px;
+    }
+    .hero-command-strip,
+    .system-board,
+    .milestone-grid,
+    .quota-list,
+    .edu-grid,
+    .rec{
+      grid-template-columns:1fr;
+    }
+  }
+  @media (max-width:560px){
+    .hero{
+      padding-top:0;
+    }
+    .hero-cover,
+    .hero-cover img,
+    .executive-portrait,
+    .executive-portrait img{
+      min-height:560px;
+    }
+    .hero-cover{
+      clip-path:polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+    }
+    .hero-cover__identity{
+      left:18px;
+      right:18px;
+      top:28px;
+    }
+    .hero-cover__identity > span{
+      font-size:0.72rem;
+    }
+    .portrait-note{
+      min-width:112px;
+      padding:11px 12px;
+    }
+    .portrait-note span{
+      font-size:1.18rem;
+    }
+    .note-b{top:120px;right:14px;}
+    .note-a{left:14px;bottom:118px;}
+    .note-c{right:42px;bottom:42px;}
+    .deal-list{
+      grid-template-columns:1fr;
+    }
+    .deal:first-child{
+      grid-column:auto;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" id="nav">
+    <a href="#inicio" class="nav__brand"><span class="dot"></span> Valentina Soto</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <ul class="nav__links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#educacion">Educación</a></li>
+      <li><a href="#recomendaciones">Recomendaciones</a></li>
+    </ul>
+    <a href="#contacto" class="nav__cta">Hablemos</a>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="hero-cover reveal" id="dash">
+      <img src="https://images.unsplash.com/photo-1613186145425-5bb4eca455d7?auto=format&fit=crop&w=1600&q=80" alt="Retrato editorial de una profesional en sala de reuniones" loading="lazy">
+      <div class="hero-cover__identity">
+        <p class="eyebrow">Gerente Comercial &amp; Growth · Santiago, Chile</p>
+        <h1>Valentina Soto Pizarro</h1>
+        <span>Revenue strategy · Sales leadership · B2B Growth</span>
+      </div>
+      <div class="portrait-note note-a">
+        <span id="quotaNum">0%</span>
+        <small>cumplimiento Q1</small>
+      </div>
+      <div class="portrait-note note-b">
+        <span><b id="teamNum">0</b> personas</span>
+        <small>equipo escalado</small>
+      </div>
+      <div class="portrait-note note-c">
+        <span>$<b id="pipeNum">0</b>.0M</span>
+        <small>pipeline activo</small>
+      </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-statement reveal">
+      <h2>Construyo equipos de ventas que cumplen la cuota. <span>Y la superan.</span></h2>
+      <p>Soy Valentina Soto, con 11 años liderando ventas B2B SaaS. Ayudo a empresas a construir procesos comerciales que se pueden repetir, medir y escalar — y a founders a armar su primer equipo de ventas desde cero.</p>
+      <div class="hero__actions">
+        <a href="#resultados" class="btn btn--primary">Ver resultados</a>
+        <a href="#contacto" class="btn btn--ghost">Hablemos de tu equipo</a>
+      </div>
+    </div>
+
+    <div class="hero-command-strip reveal" aria-label="Resumen ejecutivo">
+      <div>
+        <span>01</span>
+        <strong>Diagnóstico comercial</strong>
+        <p>Encuentra el cuello de botella antes de pedirle más esfuerzo al equipo.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <strong>Playbook repetible</strong>
+        <p>Convierte ventas individuales en un proceso que otros pueden ejecutar.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <strong>Escala con control</strong>
+        <p>Mide pipeline, ciclo, conversión y retención en el mismo tablero.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOBRE MI ===================== -->
+<section class="about" id="sobre-mi">
+  <div class="wrap">
+    <div class="about__grid operating-room">
+      <div class="about__text reveal">
+        <p class="eyebrow">Sobre mí</p>
+        <h2 class="section-title">Ventas no como carisma: ventas como sistema operativo.</h2>
+        <p>Empecé escuchando reclamos en telecomunicaciones. Ahí aprendí que detrás de cada "no" hay una señal útil: presupuesto, urgencia, confianza, timing o una promesa mal explicada.</p>
+        <p>Hoy trabajo con equipos B2B que ya tienen producto, primeros clientes y presión por crecer. Mi foco es ordenar el motor comercial: mensajes, criterios de calificación, pipeline, rituales de seguimiento y traspaso a Customer Success.</p>
+        <p>No vendo humo ni plantillas eternas. Entro, detecto qué número hay que mover y dejo un sistema que el equipo pueda seguir usando cuando yo no esté en la reunión.</p>
+      </div>
+
+      <div class="war-room reveal">
+        <img src="https://images.unsplash.com/photo-1633114128729-0a8dc13406b9?auto=format&fit=crop&w=1200&q=80" alt="Equipo revisando estrategia comercial en una sala de reuniones" loading="lazy">
+        <div class="war-room__caption">
+          <span>Modo de trabajo</span>
+          <strong>Reuniones cortas, decisiones claras y métricas visibles.</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="system-board reveal">
+      <article>
+        <span>Entrada</span>
+        <h3>Mensajes y prospectos</h3>
+        <p>Define a quién perseguir, qué promesa usar y cuándo descartar una oportunidad.</p>
+      </article>
+      <article>
+        <span>Proceso</span>
+        <h3>Playbook + CRM</h3>
+        <p>Ordena etapas, responsables, señales de avance y criterios de cierre.</p>
+      </article>
+      <article>
+        <span>Salida</span>
+        <h3>Revenue + retención</h3>
+        <p>Conecta venta nueva con adopción, renovación y expansión de cuentas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCIA ===================== -->
+<section class="experience" id="experiencia">
+  <div class="wrap">
+    <p class="eyebrow">Trayectoria profesional</p>
+    <h2 class="section-title reveal">Cada rol, como un trato cerrado</h2>
+    <p class="section-lede reveal">Once años construyendo, una etapa a la vez, la capacidad de vender de forma ordenada y de hacer que un equipo venda igual sin que dependa solo de una persona.</p>
+
+    <div class="deal-list">
+      <div class="deal deal--current reveal">
+        <div class="deal__top">
+          <div>
+            <p class="deal__role">Gerente Comercial (part-time) &amp; Consultora de Ventas Freelance</p>
+            <p class="deal__company">Vela Software + consultoría independiente</p>
+          </div>
+          <div style="text-align:right;">
+            <p class="deal__period">2024 — presente</p>
+            <span class="deal__stage">En curso</span>
+          </div>
+        </div>
+        <p class="deal__desc">Lidera el área comercial part-time de una scaleup de software de gestión, y en paralelo asesora a startups B2B en etapa temprana sobre cómo armar su primer equipo y proceso de ventas.</p>
+        <div class="deal__metric"><b>2 startups</b> asesoradas en 2025; una alcanzó su primer $100K en ventas en 6 meses</div>
+      </div>
+
+      <div class="deal reveal">
+        <div class="deal__top">
+          <div>
+            <p class="deal__role">Gerente de Ventas (Sales Manager), Chile y Perú</p>
+            <p class="deal__company">Nimbus CRM</p>
+          </div>
+          <div style="text-align:right;">
+            <p class="deal__period">2022 — 2024</p>
+            <span class="deal__stage">Cerrado · Ganado</span>
+          </div>
+        </div>
+        <p class="deal__desc">A cargo del área comercial para dos países. Construyó un playbook de ventas repetible, segmentó el equipo por tipo de cuenta (SMB / Mid-market / Enterprise) y rediseñó los planes de comisiones para alinear incentivos con retención, no solo con cierre.</p>
+        <div class="deal__metric">Facturación del área: <b>$1.2M → $4.8M ARR</b> en 3 años, con el equipo creciendo de 3 a 12 personas</div>
+      </div>
+
+      <div class="deal reveal">
+        <div class="deal__top">
+          <div>
+            <p class="deal__role">Team Lead de Ventas</p>
+            <p class="deal__company">Nimbus CRM</p>
+          </div>
+          <div style="text-align:right;">
+            <p class="deal__period">2019 — 2022</p>
+            <span class="deal__stage">Cerrado · Ganado</span>
+          </div>
+        </div>
+        <p class="deal__desc">Lideró un equipo de 3 Account Executives. Rediseñó el proceso de calificación de leads pasando de un esquema BANT informal a MEDDIC, y capacitó al equipo para detectar en la primera llamada si un prospecto realmente tenía presupuesto y poder de decisión.</p>
+        <div class="deal__metric">Ciclo de ventas: <b>90 → 45 días</b>, con mejor tasa de conversión a cierre</div>
+      </div>
+
+      <div class="deal reveal">
+        <div class="deal__top">
+          <div>
+            <p class="deal__role">SDR → Account Executive</p>
+            <p class="deal__company">Bridge Software</p>
+          </div>
+          <div style="text-align:right;">
+            <p class="deal__period">2016 — 2019</p>
+            <span class="deal__stage">Cerrado · Ganado</span>
+          </div>
+        </div>
+        <p class="deal__desc">Primer rol en ventas B2B SaaS. Diseñó desde cero el proceso de prospección outbound para un nuevo segmento (PYMEs): guiones de llamada, secuencias de correo y un sistema simple de seguimiento en CRM para no perder ningún lead.</p>
+        <div class="deal__metric"><b>$0 → $400K ARR</b> en el primer año del nuevo segmento</div>
+      </div>
+
+      <div class="deal reveal">
+        <div class="deal__top">
+          <div>
+            <p class="deal__role">Ejecutiva de Atención al Cliente</p>
+            <p class="deal__company">Telnova</p>
+          </div>
+          <div style="text-align:right;">
+            <p class="deal__period">2014 — 2016</p>
+            <span class="deal__stage">Cerrado · Ganado</span>
+          </div>
+        </div>
+        <p class="deal__desc">Primer trabajo formal: atención telefónica y resolución de reclamos para clientes de telecomunicaciones. Aquí aprendió a escuchar objeciones reales y a resolver problemas bajo presión, la base de su estilo de venta consultivo.</p>
+        <div class="deal__metric">Top 3 del equipo en satisfacción de clientes (<b>NPS</b>) dos años seguidos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HITOS / RESULTADOS ===================== -->
+<section class="milestones" id="resultados">
+  <div class="wrap">
+    <p class="eyebrow">Casos con resultados medibles</p>
+    <h2 class="section-title reveal">El reto, la jugada y el resultado</h2>
+    <p class="section-lede reveal">Cuatro proyectos que muestran cómo piensa frente a un problema comercial: entender qué número hay que mover, y qué proceso hay que cambiar para moverlo.</p>
+
+    <div class="milestone-grid">
+      <div class="milestone reveal">
+        <p class="milestone__tag">Bridge Software · Nuevo segmento PYME</p>
+        <p class="milestone__title">De $0 a $400K ARR en un segmento que no existía</p>
+        <div class="milestone__row"><b>El reto</b><span>La empresa quería vender a PYMEs, pero no había mensajes, guiones ni proceso de prospección pensados para ese público.</span></div>
+        <div class="milestone__row"><b>La jugada</b><span>Diseñó y probó guiones de llamada y secuencias de correo específicas para PYME, y montó un sistema simple de seguimiento en el CRM para no perder ningún lead.</span></div>
+        <div class="milestone__row"><b>El resultado</b><span>El guion se convirtió en el estándar del equipo de SDRs para ese segmento.</span></div>
+        <div class="milestone__result">
+          <span class="milestone__metric">$400K</span>
+          <span class="milestone__metric-label">ARR nuevo en 12 meses, desde cero</span>
+        </div>
+      </div>
+
+      <div class="milestone reveal">
+        <p class="milestone__tag">Nimbus CRM · Calificación de leads</p>
+        <p class="milestone__title">Reducir a la mitad el ciclo de ventas</p>
+        <div class="milestone__row"><b>El reto</b><span>El equipo pasaba semanas negociando con prospectos que en realidad no tenían presupuesto ni poder de decisión.</span></div>
+        <div class="milestone__row"><b>La jugada</b><span>Rediseñó el proceso de calificación con metodología MEDDIC y entrenó al equipo para detectar esas señales desde la primera llamada.</span></div>
+        <div class="milestone__row"><b>El resultado</b><span>Menos tiempo perdido en oportunidades que nunca iban a cerrar, y mejor enfoque en las que sí.</span></div>
+        <div class="milestone__result">
+          <span class="milestone__metric">-50%</span>
+          <span class="milestone__metric-label">en duración del ciclo de ventas (90 → 45 días)</span>
+        </div>
+      </div>
+
+      <div class="milestone reveal">
+        <p class="milestone__tag">Nimbus CRM · Escalamiento del área</p>
+        <p class="milestone__title">Cuadruplicar la facturación sin perder margen</p>
+        <div class="milestone__row"><b>El reto</b><span>La empresa quería cuadruplicar los ingresos del área comercial sin que el costo del equipo creciera en la misma proporción.</span></div>
+        <div class="milestone__row"><b>La jugada</b><span>Construyó un playbook de ventas repetible, segmentó el equipo por tipo de cuenta y rediseñó los planes de compensación para alinear incentivos con retención.</span></div>
+        <div class="milestone__row"><b>El resultado</b><span>El equipo creció de 3 a 12 personas mientras la facturación crecía aún más rápido.</span></div>
+        <div class="milestone__result">
+          <span class="milestone__metric">4x ARR</span>
+          <span class="milestone__metric-label">en 3 años ($1.2M → $4.8M)</span>
+        </div>
+      </div>
+
+      <div class="milestone reveal">
+        <p class="milestone__tag">Nimbus CRM · Ventas + Customer Success</p>
+        <p class="milestone__title">Que el crecimiento no se fuera por la puerta de atrás</p>
+        <div class="milestone__row"><b>El reto</b><span>Las ventas crecían, pero un churn mensual del 4% se estaba comiendo gran parte del crecimiento neto.</span></div>
+        <div class="milestone__row"><b>La jugada</b><span>Diseñó un programa conjunto entre ventas y customer success: traspaso estructurado post-venta, revisiones trimestrales de cuenta y alertas tempranas de riesgo de cancelación.</span></div>
+        <div class="milestone__row"><b>El resultado</b><span>El ARR neto del área mejoró sin necesidad de vender más para compensar las bajas.</span></div>
+        <div class="milestone__result">
+          <span class="milestone__metric">-55%</span>
+          <span class="milestone__metric-label">de churn mensual (4% → 1.8%) en un año</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HABILIDADES ===================== -->
+<section class="skills" id="habilidades">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light">Habilidades</p>
+    <h2 class="section-title reveal">Cumplimiento por habilidad</h2>
+    <p class="section-lede reveal">Cada barra es una cuota: la línea marca el 100% esperado, y el relleno muestra dónde está realmente — incluyendo lo que supera la meta.</p>
+
+    <div class="quota-list">
+      <div class="quota reveal" style="--level:84.5%;">
+        <span class="quota__name">Negociación y cierre de tratos</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">134%</span>
+      </div>
+      <div class="quota reveal" style="--level:78%;">
+        <span class="quota__name">Liderazgo de equipos comerciales</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">122%</span>
+      </div>
+      <div class="quota reveal" style="--level:75%;">
+        <span class="quota__name">Prospección y generación de pipeline</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">118%</span>
+      </div>
+      <div class="quota reveal" style="--level:73.4%;">
+        <span class="quota__name">Diseño de procesos de ventas (playbooks)</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">115%</span>
+      </div>
+      <div class="quota reveal" style="--level:70%;">
+        <span class="quota__name">Presentaciones y pitch</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">110%</span>
+      </div>
+      <div class="quota reveal" style="--level:67%;">
+        <span class="quota__name">CRM (Salesforce, HubSpot, Pipedrive)</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">105%</span>
+      </div>
+      <div class="quota reveal" style="--level:71.4%;">
+        <span class="quota__name">Capacitación y onboarding de vendedores</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">100%</span>
+      </div>
+      <div class="quota reveal" style="--level:62.4%;">
+        <span class="quota__name">Forecasting y reporting</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">98%</span>
+      </div>
+      <div class="quota reveal" style="--level:58.5%;">
+        <span class="quota__name">Customer Success / retención</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">92%</span>
+      </div>
+      <div class="quota reveal" style="--level:54%;">
+        <span class="quota__name">Inglés de negocios</span>
+        <div class="quota__track"><div class="quota__target"></div><div class="quota__fill"></div></div>
+        <span class="quota__pct">85%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCACION ===================== -->
+<section class="education" id="educacion">
+  <div class="wrap">
+    <p class="eyebrow">Formación</p>
+    <h2 class="section-title reveal">Educación y certificaciones</h2>
+    <p class="section-lede reveal">Una base formal en gestión, más certificaciones puntuales tomadas cuando el trabajo las necesitaba — no antes.</p>
+
+    <div class="edu-grid">
+      <div class="edu reveal">
+        <p class="edu__year">2010 — 2014</p>
+        <p class="edu__title">Ingeniería Comercial</p>
+        <p class="edu__org">Universidad de Santiago de Chile</p>
+      </div>
+      <div class="edu reveal">
+        <p class="edu__year">2020</p>
+        <p class="edu__title">Diplomado en Dirección Comercial y Ventas</p>
+        <p class="edu__org">Universidad Adolfo Ibáñez</p>
+      </div>
+      <div class="edu reveal">
+        <p class="edu__year">2021</p>
+        <p class="edu__title">Certificación HubSpot Sales Software</p>
+        <p class="edu__org">HubSpot Academy</p>
+      </div>
+      <div class="edu reveal">
+        <p class="edu__year">2022</p>
+        <p class="edu__title">Salesforce Sales Cloud Administrator</p>
+        <p class="edu__org">Salesforce Trailhead</p>
+      </div>
+      <div class="edu reveal">
+        <p class="edu__year">2023</p>
+        <p class="edu__title">Especialización en metodología MEDDIC</p>
+        <p class="edu__org">Programa de capacitación comercial</p>
+      </div>
+      <div class="edu reveal">
+        <p class="edu__year">2025</p>
+        <p class="edu__title">Programa de liderazgo para gerencias comerciales</p>
+        <p class="edu__org">Formación continua, modalidad online</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RECOMENDACIONES ===================== -->
+<section class="recs" id="recomendaciones">
+  <div class="wrap">
+    <p class="eyebrow">Lo que dicen quienes han trabajado conmigo</p>
+    <h2 class="section-title reveal">Recomendaciones</h2>
+
+    <div class="rec-grid">
+      <div class="rec reveal">
+        <p class="rec__quote">"Valentina tomó un equipo de 3 personas y, en tres años, lo convirtió en un área de 12 con procesos que cualquiera puede seguir. Eso es lo difícil: que el crecimiento no dependa solo de ella."</p>
+        <div class="rec__person">
+          <div class="rec__avatar">RP</div>
+          <div>
+            <p class="rec__name">Rodrigo P.</p>
+            <p class="rec__role">VP Comercial, Nimbus CRM</p>
+          </div>
+        </div>
+      </div>
+      <div class="rec reveal">
+        <p class="rec__quote">"Trabajamos juntas en una campaña de generación de demanda y fue la primera vez que ventas y marketing usamos las mismas métricas para definir qué era un 'buen lead'. Eso cambió todo."</p>
+        <div class="rec__person">
+          <div class="rec__avatar">CD</div>
+          <div>
+            <p class="rec__name">Camila D.</p>
+            <p class="rec__role">Head of Marketing, Nimbus CRM</p>
+          </div>
+        </div>
+      </div>
+      <div class="rec reveal">
+        <p class="rec__quote">"Llegamos a Valentina sin ningún proceso de ventas, dependiendo 100% de mí como founder. En seis meses teníamos un playbook, un SDR contratado y nuestros primeros $100K en ventas."</p>
+        <div class="rec__person">
+          <div class="rec__avatar">IF</div>
+          <div>
+            <p class="rec__name">Ignacio F.</p>
+            <p class="rec__role">Founder, startup B2B (cliente de consultoría)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div class="contact__grid">
+      <div class="reveal">
+        <span class="open-badge"><span class="dot"></span> Abierta a consultoría, proyectos fractional y nuevas oportunidades</span>
+        <h2>¿Tu equipo de ventas necesita un proceso, no solo más esfuerzo?</h2>
+        <p>Cuéntame en qué etapa está tu equipo comercial — desde armar el primer proceso hasta escalar uno que ya funciona — y te respondo con un primer diagnóstico.</p>
+        <a href="mailto:valentina.soto@correo.cl" class="btn btn--primary">Escribir un correo</a>
+      </div>
+      <ul class="contact__list reveal">
+        <li><b>Correo</b><a href="mailto:valentina.soto@correo.cl">valentina.soto@correo.cl</a></li>
+        <li><b>LinkedIn</b><a href="#">in/valentinasotopizarro</a></li>
+        <li><b>Teléfono</b><a href="#">+56 9 8123 4590</a></li>
+        <li><b>Ubicación</b><span>Santiago, Chile (remoto / híbrido)</span></li>
+        <li><b>Disponibilidad</b><span>Consultoría: 2 cupos por trimestre</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer__inner">
+    <span>© 2026 Valentina Soto Pizarro</span>
+    <span>Sitio de ejemplo creado en weblio</span>
+  </div>
+</footer>
+
+<script>
+  // mobile nav
+  const nav = document.getElementById('nav');
+  const navToggle = document.getElementById('navToggle');
+  navToggle.addEventListener('click', () => nav.classList.toggle('open'));
+  nav.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting){
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+
+  // count-up numbers in dashboard
+  const dash = document.getElementById('dash');
+  const dashIo = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting){
+        dash.classList.add('visible');
+        animateCount('quotaNum', 0, 134, '%');
+        animateCount('teamNum', 0, 12, '');
+        animateCount('pipeNum', 0, 1.8, '', true);
+        dashIo.unobserve(dash);
+      }
+    });
+  }, {threshold:0.3});
+  dashIo.observe(dash);
+
+  function animateCount(id, start, end, suffix, decimal){
+    const el = document.getElementById(id);
+    const duration = 1400;
+    const startTime = performance.now();
+    function tick(now){
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      let value = start + (end - start) * eased;
+      el.textContent = (decimal ? value.toFixed(1) : Math.round(value)) + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+</script>
+
+</body>
+</html>
